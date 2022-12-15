@@ -1,2 +1,1 @@
-# Welcome to the BDA602 Final Project 
-# Baseball Prediction Model
+# Welcome to the BDA602 Final Project (Baseball Prediction Model)
