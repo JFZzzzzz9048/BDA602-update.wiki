@@ -1,5 +1,3 @@
-Welcome to the BDA602-Final Project 
+Welcome to the BDA602 Final Project 
 
-Baseball Prediction Model
-
-wiki!
+~Baseball Prediction Model~
